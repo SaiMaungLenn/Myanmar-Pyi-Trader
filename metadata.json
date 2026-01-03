@@ -1,0 +1,7 @@
+{
+  "name": "Myanmar Pyi Trader Pro",
+  "description": "A premium financial trading hub featuring real-time market insights, professional trading signals, educational resources, and an AI-powered market analyst powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
